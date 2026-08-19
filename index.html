@@ -20,7 +20,7 @@
           box-shadow 0.15s ease-out;
       }
 
-      /* Style Awal Section Sebelum Scroll: Blur, Redup, dan Geser ke Bawah Sedikit */
+      /* Style Awal Section Sebelum Scroll */
       .scroll-reveal {
         opacity: 0.25;
         filter: blur(8px);
@@ -32,7 +32,7 @@
         will-change: opacity, filter, transform;
       }
 
-      /* Style Ketika Section Aktif / Masuk Viewport: Jelas dan Tajam */
+      /* Style Ketika Section Aktif / Masuk Viewport */
       .scroll-reveal.active {
         opacity: 1;
         filter: blur(0px);
@@ -42,6 +42,7 @@
   </head>
 
   <body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-teal-500 selection:text-slate-900">
+    <!-- NAVBAR -->
     <nav class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
       <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
         <a href="#" class="text-xl font-bold tracking-wider text-teal-400">YOGINARA.<span class="text-white">P.S</span></a>
@@ -67,33 +68,30 @@
       </div>
     </nav>
 
+    <!-- HOME SECTION -->
     <section id="home" class="min-h-screen pt-24 pb-12 px-6 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-800 via-slate-900 to-slate-950 flex items-center justify-center overflow-hidden">
       <div class="max-w-5xl w-full grid md:grid-cols-12 gap-8 items-center justify-center">
+        <!-- ID Card Gantung -->
         <div class="md:col-span-5 w-full flex flex-col items-center relative z-20">
           <div class="w-2.5 h-12 bg-gradient-to-r from-teal-500 via-teal-400 to-teal-600 shadow-md shadow-teal-500/15 rounded-b"></div>
-
           <div class="flex flex-col items-center -mt-1 text-slate-500">
             <i class="fa-solid fa-link text-xs tracking-tighter opacity-70"></i>
             <div class="w-4 h-1.5 bg-slate-800 rounded border border-slate-700 -mt-0.5 shadow-sm"></div>
           </div>
-
           <div class="id-card-container w-full max-w-[250px] p-1 -mt-0.5">
             <div id="digital-card" class="id-card relative bg-gradient-to-br from-slate-900/95 via-slate-950/98 to-slate-900/95 rounded-xl border border-slate-700/60 shadow-xl p-3.5 overflow-hidden backdrop-blur-lg origin-top">
               <div class="absolute top-1 left-1/2 transform -translate-x-1/2 w-5 h-1 bg-slate-950 border border-slate-800 rounded-full"></div>
-
               <div class="flex justify-between items-center border-b border-slate-800 pb-2 mb-3 mt-1">
                 <div>
                   <p class="text-[8px] font-bold tracking-widest text-teal-400 uppercase">Identity Card</p>
                   <p class="text-[7px] text-slate-500 font-mono">2022-ULBI-ITS</p>
                 </div>
-                <div class="text-[8px] bg-slate-800 px-1.5 py-0.5 rounded border border-slate-700/60 font-mono text-emerald-400">D4-IT</div>
+                <div class="text-[8px] bg-slate-800 px-1.5 py-0.5 rounded border border-slate-700/60 font-mono text-emerald-400">GRADUATE</div>
               </div>
-
               <div class="flex flex-col items-center text-center space-y-2">
                 <div class="w-24 h-28 rounded-lg bg-gradient-to-b from-teal-400 to-emerald-500 p-0.5 shadow-md overflow-hidden">
                   <img src="foto.jpeg" alt="Yoginara" class="w-full h-full object-cover rounded-lg" />
                 </div>
-
                 <div class="w-full space-y-1">
                   <div>
                     <p class="text-[11px] font-bold text-white tracking-wide leading-tight">Yoginara Pratama Sitorus</p>
@@ -101,32 +99,32 @@
                   </div>
                   <p class="text-[8px] text-slate-400">Univ. Logistik & Bisnis Internasional</p>
                 </div>
-
                 <div class="pt-1 w-full border-t border-slate-800/80 flex flex-col items-center">
                   <i class="fa-solid fa-bars text-sm tracking-tighter text-slate-500 opacity-50 scale-x-120"></i>
-                  <span class="text-[6px] font-mono text-slate-500 tracking-wider">VERIFIED MEMBER</span>
+                  <span class="text-[6px] font-mono text-slate-500 tracking-wider">VERIFIED GRADUATE</span>
                 </div>
               </div>
-
               <div class="mt-2 pt-1.5 border-t border-slate-800 flex justify-between items-center text-[7px] font-mono text-slate-500">
-                <div>STATUS: <span class="text-emerald-400 font-bold">ACTIVE</span></div>
+                <div>STATUS: <span class="text-emerald-400 font-bold">READY TO WORK</span></div>
                 <div>2022 - 2026</div>
               </div>
             </div>
           </div>
         </div>
 
+        <!-- Hero Text -->
         <div class="md:col-span-7 text-center md:text-left space-y-4">
           <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">Hi, Welcome to <br class="hidden md:inline" />My Space!</h1>
           <p class="text-sm md:text-base text-slate-400 font-light max-w-xl mx-auto md:mx-0 text-justify md:text-left">
-            Saya fokus mengelola arsitektur <span class="text-teal-300 font-medium">Full Stack Web & Mobile App</span>. Terbuka untuk peluang kerja sistem remote (jarak jauh) maupun on-site (di kantor).
+            Fresh graduate D4 Teknik Informatika yang berfokus pada <span class="text-teal-300 font-medium">Full Stack Web & Mobile App</span> serta <span class="text-teal-300 font-medium">AI & Deep Learning</span>[cite: 2]. Tersedia untuk
+            penempatan kerja langsung[cite: 2].
           </p>
           <div class="flex flex-wrap justify-center md:justify-start gap-3 pt-2">
             <a href="#projects" class="bg-teal-500 hover:bg-teal-600 text-slate-950 font-bold px-5 py-2.5 rounded-full shadow-lg shadow-teal-500/20 transition-all transform hover:-translate-y-1 text-xs flex items-center gap-1.5">
               <i class="fa-solid fa-folder-open"></i> Lihat Proyek
             </a>
             <a
-              href="CV_Yoginara.pdf"
+              href="CV_Yoginara_Pratama_Sitorus.pdf"
               download="CV_Yoginara_Pratama_Sitorus.pdf"
               class="bg-slate-800 hover:bg-slate-700 text-teal-400 border border-slate-700 hover:border-teal-500/50 font-bold px-5 py-2.5 rounded-full transition-all transform hover:-translate-y-1 text-xs flex items-center gap-1.5"
             >
@@ -138,56 +136,44 @@
       </div>
     </section>
 
+    <!-- ABOUT SECTION -->
     <section id="about" class="py-24 px-6 max-w-6xl mx-auto border-t border-slate-800/40 scroll-reveal">
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div class="space-y-6">
           <h2 class="text-3xl font-bold border-l-4 border-teal-400 pl-4">Profil Singkat</h2>
           <p class="text-slate-400 leading-relaxed text-justify font-light">
-            Saya adalah mahasiswa tingkat akhir (Semester 8) D4 Teknik Informatika Universitas Logistik dan Bisnis Internasional (ULBI) dengan IPK 3,52 yang memiliki pengalaman magang di bidang rekayasa perangkat lunak. Berkompetensi dalam
-            pengembangan ekosistem web full-stack dan cross-platform mobile apps. Fokus pada pengelolaan arsitektur database relasional, perancangan RESTful API, serta implementasi logika otorisasi sistem keamanan berbasis peran (RBAC).
+            Lulusan D4 Teknik Informatika Universitas Logistik dan Bisnis Internasional (ULBI) dengan IPK 3,52[cite: 2]. Memiliki minat mendalam pada pengembangan perangkat lunak (Full Stack) dan Artificial Intelligence/Machine
+            Learning[cite: 2]. Berpengalaman dalam merancang sistem web berbasis MVC serta mengembangkan arsitektur Deep Learning untuk pengenalan emosi sinyal EEG[cite: 2].
           </p>
-
           <div class="bg-slate-950 p-5 rounded-xl border border-slate-800">
             <h3 class="text-teal-400 font-bold text-lg mb-2"><i class="fa-solid fa-graduation-cap mr-2"></i> Pendidikan</h3>
             <p class="font-semibold text-white">Universitas Logistik & Bisnis Internasional (ULBI)</p>
-            <p class="text-sm text-slate-400">D4 - Teknik Informatika (2022 - 2026)</p>
-            <p class="text-xs font-bold text-emerald-400 mt-1">IPK : 3,52</p>
+            <p class="text-sm text-slate-400">D4 - Teknik Informatika (2022 - 2026)[cite: 2]</p>
+            <p class="text-xs font-bold text-emerald-400 mt-1">IPK : 3,52[cite: 2]</p>
           </div>
         </div>
 
         <div class="space-y-4">
-          <h3 class="text-xl font-bold text-slate-200"><i class="fa-solid fa-certificate text-teal-400 mr-2"></i> Sertifikasi & Penghargaan</h3>
+          <h3 class="text-xl font-bold text-slate-200"><i class="fa-solid fa-certificate text-teal-400 mr-2"></i> Sertifikasi</h3>
           <div class="space-y-3">
             <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl flex items-center space-x-3">
               <i class="fa-brands fa-js-square text-3xl text-yellow-400"></i>
-              <div>
-                <p class="text-sm font-semibold text-white">Introduction to JavaScript Certificate</p>
-              </div>
+              <div><p class="text-sm font-semibold text-white">Introduction to JavaScript Certificate</p></div>
             </div>
             <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl flex items-center space-x-3">
               <i class="fa-brands fa-golang text-3xl text-cyan-400"></i>
-              <div>
-                <p class="text-sm font-semibold text-white">Go Programming Language Certificate</p>
-              </div>
+              <div><p class="text-sm font-semibold text-white">Go Programming Language Certificate</p></div>
             </div>
             <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl flex items-center space-x-3">
               <i class="fa-solid fa-square-poll-vertical text-3xl text-orange-400"></i>
-              <div>
-                <p class="text-sm font-semibold text-white">Sertifikat MATLAB Onramp (MathWorks)</p>
-              </div>
-            </div>
-            <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl flex items-center space-x-3 border-l-2 border-l-teal-400">
-              <i class="fa-solid fa-users text-2xl text-teal-400"></i>
-              <div>
-                <p class="text-sm font-semibold text-white">Campus Organization Certificate</p>
-                <p class="text-xs text-slate-500 font-light">PMK ULBI Multimedia Team</p>
-              </div>
+              <div><p class="text-sm font-semibold text-white">Sertifikat MATLAB Onramp (MathWorks)</p></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- EXPERIENCE SECTION -->
     <section id="experience" class="py-24 px-6 bg-slate-950/50 border-t border-b border-slate-800/60 scroll-reveal">
       <div class="max-w-4xl mx-auto">
         <div class="text-center mb-16">
@@ -200,16 +186,16 @@
             <div class="absolute -left-3 top-1 w-6 h-6 rounded-full bg-slate-900 border-2 border-teal-400 group-hover:bg-teal-400 transition-colors flex items-center justify-center">
               <div class="w-2 h-2 rounded-full bg-slate-900"></div>
             </div>
-            <div class="md:absolute md:-left-36 md:top-1 md:w-28 md:text-right text-sm font-semibold text-teal-400 mb-2 md:mb-0">Sep - Des 2025</div>
+            <div class="md:absolute md:-left-36 md:top-1 md:w-28 md:text-right text-sm font-semibold text-teal-400 mb-2 md:mb-0">Sep - Des 2025[cite: 2]</div>
             <div class="bg-slate-900 p-6 rounded-xl border border-slate-800 group-hover:border-slate-700 transition-all">
               <span class="bg-teal-500/10 text-teal-400 text-xs font-bold px-2.5 py-1 rounded">Internship</span>
               <h3 class="text-xl font-bold text-white mt-2">Full Stack Developer Intern</h3>
-              <p class="text-sm font-medium text-slate-400 mb-4">PDAM Tirta Raharja (Enterprise GRC System)</p>
+              <p class="text-sm font-medium text-slate-400 mb-4">PDAM Tirta Raharja (Enterprise GRC System)[cite: 2]</p>
               <ul class="list-disc list-inside text-slate-400 text-sm space-y-2 font-light text-justify">
-                <li>Berkontribusi dalam pengembangan sistem aplikasi web E-GRC (*Enterprise Governance, Risk, and Compliance*) berbasis PHP (CodeIgniter MVC) dan database MySQL.</li>
-                <li>Melakukan pengelolaan, penyesuaian nama, serta restrukturisasi tabel database melalui phpMyAdmin agar struktur data lebih rapi dan terorganisasi.</li>
-                <li>Mengimplementasikan logika backend untuk sistem keamanan manajemen hak akses pengguna (*Role-Based Access Control* / RBAC).</li>
-                <li>Mengembangkan dan mengintegrasikan fungsi operasi CRUD pada modul utama untuk memastikan keselarasan data antara frontend dan backend.</li>
+                <li>Berkontribusi dalam pengembangan sistem aplikasi web E-GRC (*Enterprise Governance, Risk, and Compliance*) berbasis PHP (CodeIgniter MVC) dan database MySQL[cite: 2].</li>
+                <li>Melakukan pengelolaan, penyesuaian nama, serta restrukturisasi tabel database melalui phpMyAdmin agar struktur data lebih rapi dan terorganisasi[cite: 2].</li>
+                <li>Mengimplementasikan logika backend untuk sistem keamanan manajemen hak akses pengguna (*Role-Based Access Control* / RBAC)[cite: 2].</li>
+                <li>Mengembangkan dan mengintegrasikan fungsi operasi CRUD pada modul utama untuk memastikan keselarasan data antara frontend dan backend[cite: 2].</li>
               </ul>
             </div>
           </div>
@@ -217,19 +203,43 @@
       </div>
     </section>
 
+    <!-- PROJECTS SECTION -->
     <section id="projects" class="py-24 px-6 bg-slate-950 scroll-reveal">
       <div class="max-w-6xl mx-auto">
         <div class="text-center mb-16">
-          <h2 class="text-3xl font-bold mb-4">Proyek Pilihan</h2>
-          <p class="text-slate-400 max-w-md mx-auto">Aplikasi web dan mobile yang telah saya kembangkan.</p>
+          <h2 class="text-3xl font-bold mb-4">Semua Proyek & Riset</h2>
+          <p class="text-slate-400 max-w-md mx-auto">Koleksi lengkap aplikasi web, mobile, IoT, serta riset Machine Learning.</p>
         </div>
 
         <div class="grid md:grid-cols-2 gap-8">
-          <div class="bg-slate-900 rounded-xl p-6 border border-teal-500/30 hover:border-teal-400 transition-all group space-y-4 relative overflow-hidden">
+          <!-- 1. AI & Deep Learning -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-teal-500/30 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 relative overflow-hidden flex flex-col justify-between">
+            <div class="absolute top-0 right-0 bg-teal-500/10 text-teal-400 text-[10px] font-bold px-3 py-1 rounded-bl border-b border-l border-teal-500/20">AI / DEEP LEARNING</div>
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-teal-400 text-2xl"><i class="fa-solid fa-brain"></i></div>
+                <span class="text-xs bg-slate-800 px-2 py-1 rounded text-slate-400 font-semibold">Biomedical AI</span>
+              </div>
+              <h3 class="text-xl font-bold group-hover:text-teal-400 transition-colors">Machine Learning & Deep Learning (EEG Emotion)</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Mengembangkan arsitektur deep learning hibrida yang menggabungkan CNN (ResNet) dan Transformer (Improved Self-Attention) untuk mengklasifikasi emosi manusia dari sinyal otak EEG pada dataset DEAP, DREAMER, dan SEED-IV[cite:
+                2]. Dilengkapi dashboard analitik berbasis Streamlit[cite: 2].
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Python</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">PyTorch</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">ResNet CNN</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Streamlit</span>
+            </div>
+          </div>
+
+          <!-- 2. UD Abang Adik -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 relative overflow-hidden flex flex-col justify-between">
             <div class="absolute top-0 right-0 bg-teal-500/10 text-teal-400 text-[10px] font-bold px-3 py-1 rounded-bl border-b border-l border-teal-500/20">PRODUCTION / LIVE</div>
-            <div class="flex justify-between items-start">
-              <div class="text-teal-400 text-2xl"><i class="fa-solid fa-store"></i></div>
-              <div class="flex items-center space-x-2">
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-teal-400 text-2xl"><i class="fa-solid fa-store"></i></div>
                 <a
                   href="https://aa-store-amber.vercel.app/"
                   target="_blank"
@@ -237,93 +247,119 @@
                 >
                   <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i> Live Demo
                 </a>
-                <span class="text-xs bg-slate-800 px-2 py-1 rounded text-slate-400 font-semibold">Full Stack</span>
               </div>
+              <h3 class="text-xl font-bold group-hover:text-teal-400 transition-colors">Website Katalog & Penawaran UD ABANG ADIK</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Merancang dan men-deploy sistem web katalog komersial fungsional untuk mendigitalisasi bisnis retail sepatu keluarga[cite: 2]. Membangun halaman CMS Admin serta fitur negosiasi harga terintegrasi WhatsApp API[cite: 2].
+              </p>
             </div>
-            <h3 class="text-xl font-bold group-hover:text-teal-400 transition-colors">Website Katalog & Penawaran UD ABANG ADIK</h3>
-            <p class="text-slate-400 text-sm leading-relaxed text-justify font-light">
-              Merancang dan men-deploy sistem web katalog komersial fungsional untuk mendigitalisasi bisnis retail sepatu keluarga. Membangun halaman CMS Admin (Autentikasi Login, CRUD produk, unggah aset visual) serta fitur negosiasi harga
-              terintegrasi WhatsApp API.
-            </p>
-            <div class="flex flex-wrap gap-1.5 pt-2">
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">React.js</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">Node.js</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">Express.js</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">MySQL</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">Vite / Vercel</span>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">React.js</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Node.js</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Express.js</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">MySQL</span>
             </div>
           </div>
 
-          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-slate-700 transition-all group space-y-4">
-            <div class="flex justify-between items-start">
-              <div class="text-teal-400 text-2xl"><i class="fa-solid fa-cart-shopping"></i></div>
-              <span class="text-xs bg-slate-800 px-2 py-1 rounded text-slate-400 font-semibold">Full Stack</span>
+          <!-- 3. IoT Air Quality -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-teal-400 text-2xl"><i class="fa-solid fa-microchip"></i></div>
+                <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-400 font-semibold">IoT & Web</span>
+              </div>
+              <h3 class="text-xl font-bold group-hover:text-teal-400 transition-colors">Sistem Monitoring Kualitas Udara (CO2) IoT</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Mengembangkan sistem monitoring CO2 berbasis IoT end-to-end yang mengirimkan data sensor ESP32 ke Supabase Cloud secara real-time, dilengkapi web dashboard interaktif[cite: 2].
+              </p>
             </div>
-            <h3 class="text-xl font-bold group-hover:text-teal-400 transition-colors">Aplikasi E-Commerce Sepatu Brand Lokal</h3>
-            <p class="text-slate-400 text-sm leading-relaxed text-justify font-light">
-              Mengembangkan arsitektur website penjualan ritel sepatu lokal fungsional yang mencakup pembuatan katalog data otomatis, sistem manajemen keranjang belanja, serta kecocokan modul pemesanan backend.
-            </p>
-            <div class="flex flex-wrap gap-1.5 pt-2">
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">Golang</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">MongoDB</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">Tailwind CSS</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-teal-300 border border-slate-800">Swagger API</span>
-            </div>
-          </div>
-
-          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-slate-700 transition-all group space-y-4">
-            <div class="flex justify-between items-start">
-              <div class="text-purple-400 text-2xl"><i class="fa-solid fa-hospital-user"></i></div>
-              <span class="text-xs bg-slate-800 px-2 py-1 rounded text-slate-400 font-semibold">Full Stack</span>
-            </div>
-            <h3 class="text-xl font-bold group-hover:text-purple-400 transition-colors">Aplikasi Tiket Antrean Rumah Sakit</h3>
-            <p class="text-slate-400 text-sm leading-relaxed text-justify font-light">
-              Membangun website sistem antrean rekam medis terintegrasi basis data relasional secara end-to-end untuk mendistribusikan token dan memudahkan pasien mengambil nomor antrean secara online.
-            </p>
-            <div class="flex flex-wrap gap-1.5 pt-2">
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-purple-300 border border-slate-800">PHP</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-purple-300 border border-slate-800">MySQL</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-purple-300 border border-slate-800">phpMyAdmin</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-purple-300 border border-slate-800">JavaScript</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-purple-300 border border-slate-800">Tailwind CSS</span>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">ESP32 (C/C++)</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Supabase</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Tailwind CSS</span>
             </div>
           </div>
 
-          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-slate-700 transition-all group space-y-4">
-            <div class="flex justify-between items-start">
-              <div class="text-emerald-400 text-2xl"><i class="fa-solid fa-ticket"></i></div>
-              <span class="text-xs bg-slate-800 px-2 py-1 rounded text-slate-400 font-semibold">Backend</span>
+          <!-- 4. E-Commerce Sepatu -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-teal-400 text-2xl"><i class="fa-solid fa-cart-shopping"></i></div>
+                <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-400 font-semibold">Full Stack</span>
+              </div>
+              <h3 class="text-xl font-bold group-hover:text-teal-400 transition-colors">Aplikasi E-Commerce Sepatu Brand Lokal</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Mengembangkan arsitektur website penjualan ritel sepatu lokal yang mencakup katalog otomatis, keranjang belanja, serta dokumentasi Swagger API[cite: 2].
+              </p>
             </div>
-            <h3 class="text-xl font-bold group-hover:text-emerald-400 transition-colors">Aplikasi Penjualan Tiket Wisata Lokal</h3>
-            <p class="text-slate-400 text-sm leading-relaxed text-justify font-light">
-              Mendesain arsitektur backend sistem pencarian, penemuan destinasi pariwisata yang dinamis, serta rekayasa alur modul pemesanan tiket dengan struktur data non-relasional yang efisien.
-            </p>
-            <div class="flex flex-wrap gap-1.5 pt-2">
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-emerald-300 border border-slate-800">Golang</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-emerald-300 border border-slate-800">MongoDB</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-emerald-300 border border-slate-800">JavaScript</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-emerald-300 border border-slate-800">Tailwind CSS</span>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Golang</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">MongoDB</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-teal-300 border border-slate-800">Swagger API</span>
             </div>
           </div>
 
-          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-slate-700 transition-all group space-y-4">
-            <div class="flex justify-between items-start">
-              <div class="text-cyan-400 text-2xl"><i class="fa-solid fa-fish-finned"></i></div>
-              <span class="text-xs bg-slate-800 px-2 py-1 rounded text-slate-400 font-semibold">Mobile</span>
+          <!-- 5. Tiket Antrean RS -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-purple-400 text-2xl"><i class="fa-solid fa-hospital-user"></i></div>
+                <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-400 font-semibold">Full Stack</span>
+              </div>
+              <h3 class="text-xl font-bold group-hover:text-purple-400 transition-colors">Aplikasi Tiket Antrean Rumah Sakit</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Membangun website sistem antrean rekam medis terintegrasi basis data relasional secara end-to-end untuk mendistribusikan token dan memudahkan pasien mengambil nomor antrean secara online[cite: 2].
+              </p>
             </div>
-            <h3 class="text-xl font-bold group-hover:text-cyan-400 transition-colors">Aplikasi Penjualan Ikan Cupang</h3>
-            <p class="text-slate-400 text-sm leading-relaxed text-justify font-light">
-              Berperan sebagai Mobile Developer, membangun aplikasi m-commerce lintas platform (Android/iOS) yang dilengkapi fungsionalitas katalog produk interaktif serta sistem transaksi checkout pemesanan langsung.
-            </p>
-            <div class="flex flex-wrap gap-1.5 pt-2">
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-cyan-300 border border-slate-800">Dart</span>
-              <span class="text-xs bg-slate-950 px-2 py-1 rounded text-cyan-300 border border-slate-800">Flutter</span>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-purple-300 border border-slate-800">PHP</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-purple-300 border border-slate-800">MySQL</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-purple-300 border border-slate-800">JavaScript</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-purple-300 border border-slate-800">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <!-- 6. Tiket Wisata Lokal -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-emerald-400 text-2xl"><i class="fa-solid fa-ticket"></i></div>
+                <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-400 font-semibold">Backend</span>
+              </div>
+              <h3 class="text-xl font-bold group-hover:text-emerald-400 transition-colors">Aplikasi Penjualan Tiket Wisata Lokal</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Mendesain arsitektur backend sistem pencarian destinasi pariwisata yang dinamis, serta rekayasa alur pemesanan tiket dengan struktur data non-relasional yang efisien[cite: 2].
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-emerald-300 border border-slate-800">Golang</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-emerald-300 border border-slate-800">MongoDB</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-emerald-300 border border-slate-800">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <!-- 7. Penjualan Ikan Cupang (Full Width) -->
+          <div class="bg-slate-900 rounded-xl p-6 border border-slate-800 hover:border-teal-400 transition-all duration-300 hover:-translate-y-1 group space-y-4 md:col-span-2 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-3">
+                <div class="text-cyan-400 text-2xl"><i class="fa-solid fa-fish-finned"></i></div>
+                <span class="text-xs bg-slate-800 px-2.5 py-1 rounded text-slate-400 font-semibold">Mobile</span>
+              </div>
+              <h3 class="text-xl font-bold group-hover:text-cyan-400 transition-colors">Aplikasi Penjualan Ikan Cupang Berbasis Mobile</h3>
+              <p class="text-slate-400 text-sm leading-relaxed text-justify font-light mt-2">
+                Berperan sebagai Mobile Developer, membangun aplikasi m-commerce lintas platform (Android/iOS) yang dilengkapi fungsionalitas katalog produk interaktif serta sistem transaksi pemesanan langsung[cite: 2].
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/80">
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-cyan-300 border border-slate-800">Dart</span>
+              <span class="text-xs bg-slate-950 px-2.5 py-1 rounded text-cyan-300 border border-slate-800">Flutter</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- SKILLS & ORGANIZATION SECTION -->
     <section id="skills" class="py-24 px-6 max-w-6xl mx-auto scroll-reveal">
       <div class="grid md:grid-cols-2 gap-12">
         <div class="space-y-6">
@@ -336,28 +372,25 @@
                 <span class="bg-slate-800 text-teal-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Express.js</span>
                 <span class="bg-slate-800 text-teal-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">CodeIgniter (MVC)</span>
                 <span class="bg-slate-800 text-teal-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Flutter</span>
-                <span class="bg-slate-800 text-teal-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Tailwind CSS</span>
-                <span class="bg-slate-800 text-teal-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Bootstrap</span>
+                <span class="bg-slate-800 text-teal-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">PyTorch / Streamlit</span>
               </div>
             </div>
             <div>
               <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Programming Languages</p>
               <div class="flex flex-wrap gap-2">
                 <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">JavaScript (ES6+)</span>
-                <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Node.js</span>
+                <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Python</span>
                 <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">PHP</span>
                 <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Golang</span>
                 <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Dart</span>
-                <span class="bg-slate-800 text-emerald-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">HTML5 / CSS3</span>
               </div>
             </div>
             <div>
               <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Databases & Tools</p>
               <div class="flex flex-wrap gap-2">
                 <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">MySQL</span>
-                <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">phpMyAdmin</span>
+                <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Supabase (PostgreSQL)</span>
                 <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">MongoDB</span>
-                <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Swagger</span>
                 <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Git / GitHub</span>
                 <span class="bg-slate-800 text-cyan-300 text-xs px-3 py-1.5 rounded-md border border-slate-700">Vercel</span>
               </div>
@@ -372,18 +405,18 @@
             <h3 class="text-xl font-bold text-white">Tim Multimedia & Operator</h3>
             <p class="text-sm font-medium text-slate-400">PMK ULBI</p>
             <p class="text-slate-400 text-sm leading-relaxed text-justify font-light">
-              Aktif berkontribusi sebagai bagian dari tim multimedia PMK ULBI. Bertanggung jawab dalam pengelolaan produksi konten media visual, manajemen alur live-streaming, serta penyiapan kebutuhan infrastruktur teknis multimedia untuk
-              mensukseskan berbagai kegiatan formal berskala besar di kampus.
+              Aktif berkontribusi sebagai bagian dari tim multimedia PMK ULBI[cite: 2]. Bertanggung jawab dalam pengelolaan produksi konten media visual, manajemen alur live-streaming, serta penyiapan kebutuhan infrastruktur teknis
+              multimedia untuk mensukseskan berbagai kegiatan kampus[cite: 2].
             </p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- CONTACT SECTION -->
     <section id="contact" class="py-24 px-6 max-w-4xl mx-auto text-center border-t border-slate-800/60 scroll-reveal">
       <h2 class="text-3xl font-bold mb-4">Hubungi Kontak</h2>
       <p class="text-slate-400 mb-8 max-w-md mx-auto">Silakan hubungi saya untuk kolaborasi atau peluang karir lebih lanjut.</p>
-
       <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4 justify-center items-center">
         <a href="tel:+6281360640668" class="flex items-center justify-center space-x-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 p-3 rounded-xl transition-all">
           <i class="fa-solid fa-phone text-teal-400"></i>
@@ -401,10 +434,12 @@
       <p class="text-xs text-slate-500 mt-4"><i class="fa-solid fa-location-dot text-red-400 mr-1"></i> Bandung, Jawa Barat, Indonesia</p>
     </section>
 
+    <!-- FOOTER -->
     <footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-500">
       <p>&copy; 2026 Yoginara Pratama Sitorus</p>
     </footer>
 
+    <!-- JAVASCRIPT -->
     <script>
       // MOBILE MENU NAVIGATION
       const menuBtn = document.getElementById('menu-btn');
@@ -445,24 +480,21 @@
       const sections = document.querySelectorAll('.scroll-reveal');
 
       const options = {
-        root: null, // Relatif terhadap viewport browser
-        threshold: 0.15, // Memicu aksi saat 15% bagian section sudah terlihat di layar
-        rootMargin: '0px 0px -50px 0px', // Memberikan sedikit offset ruang di area bawah
+        root: null,
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px',
       };
 
       const observer = new IntersectionObserver((entries, observer) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            // Ketika section masuk ke layar, tambahkan class 'active'
             entry.target.classList.add('active');
           } else {
-            // Hapus class 'active' agar efek blur bekerja kembali saat di-scroll menjauh
             entry.target.classList.remove('active');
           }
         });
       }, options);
 
-      // Mendaftarkan seluruh section bertipe scroll-reveal ke dalam sistem deteksi observer
       sections.forEach((section) => {
         observer.observe(section);
       });
